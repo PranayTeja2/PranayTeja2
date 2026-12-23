@@ -160,26 +160,6 @@ A modern React-based productivity application that helps users organize daily ta
 
 ---
 
-## 📸 Project Screenshots
-
-### 💰 SpendWise Dashboard
-
-<div align="center">
-
-<img src="Screenshots/dashboard.png" width="90%" alt="SpendWise Dashboard">
-
-</div>
-
-### 📋 TaskFlow Task Management
-
-<div align="center">
-
-<img src="Screenshots/task%20management.png" width="90%" alt="TaskFlow Task Management">
-
-</div>
-
----
-
 ## 📊 GitHub Statistics
 
 <div align="center">
