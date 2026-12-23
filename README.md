@@ -176,10 +176,6 @@ A modern React-based productivity application that helps users organize daily ta
 
 <br><br>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=PranayTeja2&bg_color=191724&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=false&border_color=EF93C4" width="100%" alt="GitHub Activity Graph">
-
-</div>
-
 ---
 
 ## 📄 Resume
