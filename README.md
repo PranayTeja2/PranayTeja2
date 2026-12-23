@@ -4,12 +4,12 @@
 <!-- Pink Responsive Profile Banner -->
 
 <a href="https://github.com/PranayTeja2">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Pranay%20Teja&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20Intern%20%7C%20Aspiring%20Software%20Developer&descAlignY=58&descSize=17" width="100%" alt="Pink Profile Banner">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Pranay%20Teja&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20Aspiring%20Software%20Developer&descAlignY=58&descSize=17" width="100%" alt="Pink Profile Banner">
 </a>
 
 # Hey there, I'm Pranay Teja 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Aspiring+Frontend+Developer;React.js+%26+JavaScript+Learner;Building+Real-World+Web+Applications;Turning+Ideas+Into+Projects" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Aspiring+Software+Developer;Exploring+Web+Development+%26+Programming;Java+%26+JavaScript+Learner;Building+Real-World+Projects;Interested+in+AI+%26+Emerging+Technologies;Turning+Ideas+Into+Projects" alt="Typing SVG">
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=PranayTeja2&label=Profile%20Views&color=EF93C4&style=for-the-badge" alt="Profile Views">
@@ -27,25 +27,29 @@
 <tr>
 <td width="65%" valign="middle">
 
-✨ I'm a Computer Science student passionate about frontend development and building interactive web applications.
+✨ I'm a Computer Science student passionate about technology, software development, and creating practical digital solutions.
 
 🎓 Pursuing **B.Sc. Computer Science with Cognitive Systems** at GITAM, Hyderabad.
 
-💻 Interested in creating responsive, user-friendly, and practical web applications.
+💻 Exploring web development, programming, databases, and emerging technologies.
 
-🌱 Currently learning React.js and improving my JavaScript and frontend development skills.
+🌱 Continuously learning new tools, improving my technical skills, and strengthening my problem-solving abilities.
 
-🚀 Building projects to gain hands-on experience and strengthen my development portfolio.
+🚀 Building real-world projects to gain hands-on experience and turn ideas into working applications.
 
-🤖 Exploring AI coding assistants such as ChatGPT, GitHub Copilot, and other development tools.
+🤖 Interested in Artificial Intelligence, Machine Learning, and how technology can solve everyday problems.
 
-🎯 My goal is to become a skilled frontend developer and build meaningful digital experiences.
+🎯 My goal is to become a versatile software developer, contribute to meaningful projects, and keep growing as a technology professional.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding Animation">
+<img src="https://github.com/PranayTeja2.png" width="180" alt="Pranay Teja GitHub Profile Picture">
+
+<br><br>
+
+<img src="https://media.giphy.com/media/qgQUggACs3Pfv687qPC/giphy.gif" width="100%" alt="Coding Animation">
 
 </td>
 </tr>
@@ -57,28 +61,30 @@
 
 <div align="center">
 
-### Frontend Development
+### Web Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=light" alt="Frontend Technologies">
-
-### Development Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Development Tools">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=light" alt="Web Technologies">
 
 ### Programming & Database
 
 <img src="https://skillicons.dev/icons?i=java,mysql&theme=light" alt="Programming and Database">
 
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Development Tools">
+
 </div>
 
 ### Skills
 
-- HTML5
-- CSS3
+- HTML5 & CSS3
 - JavaScript (ES6+)
 - React.js
 - Responsive Web Design
-- React Hooks and Component-Based Development
+- Component-Based Development
+- Java Programming
+- SQL & MySQL
+- Database Management Basics
 - Local Storage
 - Git & GitHub
 - Vite
@@ -99,9 +105,10 @@
 
 ### 💰 SpendWise – Smart Expense Tracker
 
-A responsive web application designed to help users manage personal finances, track expenses, and visualize spending patterns.
+A responsive web application designed to help users manage personal finances, track expenses, and visualize spending patterns through an interactive dashboard.
 
 **Features:**
+
 - Dashboard displaying income, expenses, and balance
 - Add and manage income and expense transactions
 - Expense category visualization using charts
@@ -132,6 +139,7 @@ A responsive web application designed to help users manage personal finances, tr
 A modern React-based productivity application that helps users organize daily tasks, manage priorities, track deadlines, and monitor productivity through an interactive dashboard.
 
 **Features:**
+
 - Create, edit, and delete tasks
 - Mark tasks as completed or pending
 - Categorize tasks into Study, Work, Personal, and Other
@@ -152,6 +160,26 @@ A modern React-based productivity application that helps users organize daily ta
 
 ---
 
+## 📸 Project Screenshots
+
+### 💰 SpendWise Dashboard
+
+<div align="center">
+
+<img src="Screenshots/dashboard.png" width="90%" alt="SpendWise Dashboard">
+
+</div>
+
+### 📋 TaskFlow Task Management
+
+<div align="center">
+
+<img src="Screenshots/task%20management.png" width="90%" alt="TaskFlow Task Management">
+
+</div>
+
+---
+
 ## 📊 GitHub Statistics
 
 <div align="center">
@@ -169,6 +197,18 @@ A modern React-based productivity application that helps users organize daily ta
 <br><br>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=PranayTeja2&bg_color=191724&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=false&border_color=EF93C4" width="100%" alt="GitHub Activity Graph">
+
+</div>
+
+---
+
+## 📄 Resume
+
+<div align="center">
+
+<a href="https://github.com/PranayTeja2">
+  <img src="https://img.shields.io/badge/Resume-View%20My%20Profile-FF69B4?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume">
+</a>
 
 </div>
 
