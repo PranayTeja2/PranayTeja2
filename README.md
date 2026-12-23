@@ -1,17 +1,15 @@
+
 <div align="center">
 
-<!-- 🌸 Pink Responsive Profile Banner -->
+<!-- Pink Responsive Profile Banner -->
 
 <a href="https://github.com/PranayTeja2">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Pranay%20Teja&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=18">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Pranay%20Teja&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=18" width="100%" alt="Pink Profile Banner">
-  </picture>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=Pranay%20Teja&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Developer%20Intern%20%7C%20Aspiring%20Software%20Developer&descAlignY=58&descSize=17" width="100%" alt="Pink Profile Banner">
 </a>
 
 # Hey there, I'm Pranay Teja 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Aspiring+Software+Developer;AI%2FML+Enthusiast;Building+Real-World+Projects;Learning+Something+New+Every+Day" alt="Typing SVG">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Aspiring+Frontend+Developer;React.js+%26+JavaScript+Learner;Building+Real-World+Web+Applications;Turning+Ideas+Into+Projects" alt="Typing SVG">
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=PranayTeja2&label=Profile%20Views&color=EF93C4&style=for-the-badge" alt="Profile Views">
@@ -29,19 +27,19 @@
 <tr>
 <td width="65%" valign="middle">
 
-✨ I'm a Computer Science student passionate about software development and Artificial Intelligence.
+✨ I'm a Computer Science student passionate about frontend development and building interactive web applications.
 
 🎓 Pursuing **B.Sc. Computer Science with Cognitive Systems** at GITAM, Hyderabad.
 
-💻 Interested in building practical applications that solve real-world problems.
+💻 Interested in creating responsive, user-friendly, and practical web applications.
 
-🤖 Exploring Machine Learning, Computer Vision, and AI-powered solutions.
+🌱 Currently learning React.js and improving my JavaScript and frontend development skills.
 
-🌱 Currently improving my programming, problem-solving, and development skills.
+🚀 Building projects to gain hands-on experience and strengthen my development portfolio.
 
-🎯 My goal is to become a skilled software developer and create meaningful technology.
+🤖 Exploring AI coding assistants such as ChatGPT, GitHub Copilot, and other development tools.
 
-💬 Always curious to learn, build, and explore new technologies.
+🎯 My goal is to become a skilled frontend developer and build meaningful digital experiences.
 
 </td>
 
@@ -59,46 +57,98 @@
 
 <div align="center">
 
-### Programming Languages
+### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=java,python,js,html,css&theme=light" alt="Programming Languages">
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite&theme=light" alt="Frontend Technologies">
 
-### Database & Development
+### Development Tools
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode&theme=light" alt="Database and Development Tools">
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Development Tools">
 
-### AI / ML Technologies
+### Programming & Database
 
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn&theme=light" alt="AI ML Technologies">
+<img src="https://skillicons.dev/icons?i=java,mysql&theme=light" alt="Programming and Database">
 
 </div>
 
+### Skills
+
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- React.js
+- Responsive Web Design
+- React Hooks and Component-Based Development
+- Local Storage
+- Git & GitHub
+- Vite
+- Basic UI Development and Debugging
+- AI-Assisted Coding and Development
+
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <div align="center">
 
-<a href="https://github.com/PranayTeja2">
-  <img src="https://img.shields.io/badge/💰_SpendWise-Smart_Expense_Tracker-FF69B4?style=for-the-badge" alt="SpendWise Smart Expense Tracker">
+<a href="https://github.com/PranayTeja2/Spendwise-Smart-Expense-Tracker">
+  <img src="https://img.shields.io/badge/💰_SpendWise-Smart_Expense_Tracker-FF69B4?style=for-the-badge" alt="SpendWise">
 </a>
 
 </div>
 
 ### 💰 SpendWise – Smart Expense Tracker
 
-- A web-based application to manage and track personal expenses.
-- Displays financial summaries and spending insights through charts.
-- Helps users monitor expenses and manage their budget.
-- Built using HTML, CSS, JavaScript, Chart.js, and LocalStorage.
+A responsive web application designed to help users manage personal finances, track expenses, and visualize spending patterns.
+
+**Features:**
+- Dashboard displaying income, expenses, and balance
+- Add and manage income and expense transactions
+- Expense category visualization using charts
+- Transaction history and deletion
+- Dark and light theme
+- Persistent data storage using Local Storage
+- Responsive user interface
+
+**Technologies:** HTML5, CSS3, JavaScript, Chart.js, Local Storage
+
+**Links:**
+
+- [GitHub Repository](https://github.com/PranayTeja2/Spendwise-Smart-Expense-Tracker)
+- [Live Demo](https://pranayteja2.github.io/Spendwise-Smart-Expense-Tracker/)
+
+---
 
 <div align="center">
 
-<a href="https://github.com/PranayTeja2">
-  <img src="https://img.shields.io/badge/View_Project_on_GitHub-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+<a href="https://github.com/PranayTeja2/TaskFlow-Smart-Task-Manager">
+  <img src="https://img.shields.io/badge/📋_TaskFlow-Smart_Task_Manager-FF69B4?style=for-the-badge" alt="TaskFlow">
 </a>
 
 </div>
+
+### 📋 TaskFlow – Smart Task Manager
+
+A modern React-based productivity application that helps users organize daily tasks, manage priorities, track deadlines, and monitor productivity through an interactive dashboard.
+
+**Features:**
+- Create, edit, and delete tasks
+- Mark tasks as completed or pending
+- Categorize tasks into Study, Work, Personal, and Other
+- Assign Low, Medium, and High priority levels
+- Set task due dates
+- Search tasks by title or description
+- Filter tasks by All, Pending, and Completed status
+- Dashboard displaying total, pending, and completed tasks
+- Productivity progress bar
+- Persistent task storage using Local Storage
+- Responsive and modern interface
+
+**Technologies:** React.js, JavaScript, HTML5, CSS3, Vite, Local Storage
+
+**Links:**
+
+- [GitHub Repository](https://github.com/PranayTeja2/TaskFlow-Smart-Task-Manager)
 
 ---
 
@@ -134,6 +184,10 @@
 
 <a href="https://www.linkedin.com/in/pranay-teja-bommagalla-a433883bb/">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="mailto:pranayxyz.001@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
 </div>
